@@ -6,7 +6,7 @@
 
 ```bash
 # 将适配器文件复制到 opencli 目录
-cp *.js ~/.opencli/clis/iwencai/
+cp src/*.js ~/.opencli/clis/iwencai/
 
 # 验证安装
 opencli validate iwencai/chat iwencai/screener iwencai/search iwencai/investment-square
