@@ -17,6 +17,7 @@
 
 ## 目录结构
 
+```text
 opencli-private-adapters/
 ├── README.md                    # 用户说明、命令目录和部署方式
 ├── AGENTS.md                    # AI 编码助手开发约定
@@ -35,6 +36,7 @@ opencli-private-adapters/
     ├── mastersgo/               # 超级挖掘机适配器
     ├── glados/                  # GLaDOS 适配器
     └── workbuddy/               # WorkBuddy 适配器
+```
 
 源码严格按站点目录组织，所有已实现适配器直接位于对应的 src/<site>/ 目录。
 
