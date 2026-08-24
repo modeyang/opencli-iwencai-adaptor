@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "description": "Implemented local OpenCLI adapters tracked by this repository",
+  "shared": ["src/_shared/site-auth.js"],
+  "adapters": [
+    {
+      "site": "iwencai",
+      "description": "同花顺问财 AI 对话、选股、搜索与投研库",
+      "files": [
+        { "source": "src/iwencai/auth.js", "commands": ["whoami", "login"] },
+        { "source": "src/iwencai/chat.js", "commands": ["history", "chat"] },
+        { "source": "src/iwencai/screener.js", "commands": ["screener"] },
+        { "source": "src/iwencai/search.js", "commands": ["search"] },
+        { "source": "src/iwencai/investment-square.js", "commands": ["topics", "articles", "article", "follow"] }
+      ]
+    },
+    {
+      "site": "robo",
+      "description": "Datayes Robo 研报与信息流",
+      "files": [
+        { "source": "src/robo/report.js", "commands": ["types", "search", "detail", "sentiment", "hot"] },
+        { "source": "src/robo/feed.js", "commands": ["list", "item", "find", "columns", "watch"] }
+      ]
+    },
+    {
+      "site": "guba",
+      "description": "东方财富股吧、话题与情绪信息",
+      "files": [
+        { "source": "src/guba/stock.js", "commands": ["stock-list", "stock-post", "stock-sentiment"] },
+        { "source": "src/guba/topic.js", "commands": ["topic-list", "topic-feed"] },
+        { "source": "src/guba/homepage.js", "commands": ["homepage-hot"] },
+        { "source": "src/guba/search.js", "commands": ["search", "search-hot"] }
+      ]
+    },
+    {
+      "site": "mastersgo",
+      "description": "超级挖掘机投研分析与报告导出",
+      "files": [
+        { "source": "src/mastersgo/analyze.js", "commands": ["analyze"] },
+        { "source": "src/mastersgo/export.js", "commands": ["export"] }
+      ]
+    },
+    {
+      "site": "glados",
+      "description": "GLaDOS 每日签到",
+      "files": [{ "source": "src/glados/checkin.js", "commands": ["checkin"] }]
+    },
+    {
+      "site": "workbuddy",
+      "description": "WorkBuddy Buddy 加油站每日签到",
+      "files": [{ "source": "src/workbuddy/checkin.js", "commands": ["checkin"] }]
+    }
+  ],
+  "excludedTemplates": [
+    { "site": "yhxs", "source": "~/.opencli/clis/yhxs/search.js", "reason": "OpenCLI 生成模板，尚未实现" },
+    { "site": "szlc", "source": "~/.opencli/clis/szlc/search.js", "reason": "OpenCLI 生成模板，尚未实现" },
+    { "site": "baidu", "source": "~/.opencli/clis/baidu/search.js", "reason": "OpenCLI 生成模板，尚未实现" }
+  ]
+}

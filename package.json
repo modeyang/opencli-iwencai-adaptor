@@ -1,0 +1,12 @@
+{
+  "name": "opencli-private-adapters",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Locally developed OpenCLI adapters for research, finance, communities, and productivity",
+  "scripts": {
+    "sync": "node scripts/sync-adapters.mjs",
+    "sync:check": "node scripts/sync-adapters.mjs --check",
+    "validate": "node scripts/validate-adapters.mjs"
+  }
+}
